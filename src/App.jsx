@@ -1,10 +1,10 @@
 import React from 'react'
-import Navbar from './Components/Navbar'
-import Input from './Components/input'
-import Pokedex from './Components/pokedex'
+import Navbar from './components/Navbar'
+import Input from './components/input'
+import Pokedex from './components/pokedex'
 import { Route, Routes } from 'react-router-dom'
-import Details from './Components/details'
-import PageNotFound from './Components/Notfound'
+import Details from './components/details'
+import PageNotFound from './components/Notfound'
 
 const App = () => {
   return (
