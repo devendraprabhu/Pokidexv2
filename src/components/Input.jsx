@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import Pokedex from './pokedex'
+
 
 const Input = () => {
    const [pokemonname, setpokemonname] = useState("")
